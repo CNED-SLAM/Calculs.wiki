@@ -12,8 +12,9 @@ Pour suivre ce guide, vous devez préalablement avoir suivi le guide  "Lier Visu
 
 <h1>1. Récupérer un projet pour la revue de code</h1>
 Imaginons que le projet vu dans le guide précédent (projet 'Calculs' qui a été déposé sur GitHub) a été créé par un autre développeur. Vous allez maintenant voir comment récupérer ce projet pour en faire la revue de code. <br>
-En réalité, la procédure est un peu différente, en utilisant 2 dépôts séparés. Mais pour ce premier exemple, on ne va utiliser qu'un dépôt avec plusieurs branches. <br>
-On pourrait aussi imaginer que c'est vous-même qui avez décidé de gérer un travail en parallèle de votre projet, pour ensuite "fusionner" votre travail que s'il vous paraît correct.<br>
+En réalité, la procédure est un peu différente, en utilisant 2 dépôts séparés (celui du propriétaire du projet et celui du contributeur). En effet, dans ce cas on fait un <strong>fork</strong> du dépôt d'origine.<br>
+Mais pour ce premier exemple, on ne va utiliser qu'un dépôt. Comme il n'est pas possible de forker son propre dépôt, on va faire un <strong>clone</strong> et gérer les modifications dans une <strong>branche</strong>. Tout ceci va être ewpliqué en détail.<br>
+Donc ici on va imaginer que c'est vous-même qui avez décidé de gérer un travail de revue de code sur votre projet, pour ensuite "fusionner" votre travail que s'il vous paraît correct.<br>
 <br>
 Avant tout, il faut récupérer l'adresse du dépôt en ligne. <br>
 Allez sur votre compte Github et plus précisément sur votre dépôt 'Calculs'.<br>
