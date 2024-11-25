@@ -69,13 +69,13 @@ A droite, allez dans l'onglet "Modification Git".<br>
 Remplissez le message. Par exemple : "Eviter une répétition de code.".<br>
 Les messages des commits doivent être courts mais explicites pour mieux se rappeler du but de chaque commit.<br>
 Sous la zone du message, ouvrez le combo avec la petite flèche et sélectionnez 'Valider tout et pousser" (commit and push). <br>
-Cela permet d'enregistrer les modifications, au niveau de la branche, dans le git local à Visual Studio (commit), mais aussi d'envoyer les modifications vers GitHub (push). Au bout d'un moment, remarquez le message (sur fond jaune) "relecture de origin envoyé avec succès".<br>
+Cela permet d'enregistrer les modifications, au niveau de la branche, dans le git local à Visual Studio (commit), mais aussi d'envoyer les modifications vers GitHub (push). Au bout d'un moment, remarquez le message "relecture de origin envoyé avec succès".<br>
 Si vous retournez sur GitHub ou que vous actualisez la page de GitHub (si elle est restée ouverte), vous allez voir que maintenant, il y a marqué "2 branches". Si vous cliquez sur "2 branches", vous retrouvez la banche "master" et maintenant, aussi votre branche.
 
 <h2>2D. Demander la prise en compte des modifications (Pull Request) </h2>
 Vous allez pouvoir maintenant informer le développeur responsable du code (et donc de la branche master) de vos propositions de modifications, en lui envoyant une requête "Pull Request" (demande de tirage). <br>
 <br>
-Allez dans le menu "Git > GitHub > Nouvelle demande de tirage (pull request)".<br>
+Dans Visual Studio, allez dans le menu "Git > GitHub > Nouvelle demande de tirage (pull request)".<br>
 <br>
 Normalement, un nouvel onglet s'est ouvert au centre avec :<br>
 - au centre, le fichier modifié avec la version avant, la version après ;<br>
@@ -129,7 +129,7 @@ Normalement, si les comptes étaient séparés, en qualité de contributeur, vou
 À tout moment, le propriétaire peut accepter ou refuser la demande.
 
 <h4>Accepter une demande</h4>
-Sur le site GitHub, dans la conversation, cliquez sur "Merge pull request".<br>
+Sur le site GitHub, dans la conversation, cliquez sur "Merge pull request" (placé en dessous de l'ajout du commentaire).<br>
 Une confirmation est demandée : cliquez sur "Confirm merge".<br>
 <br>
 Dans Visual Studio, retournez dans le menu "Git > GitHub > Voir les demandes de tirages (pull requests)".<br>
