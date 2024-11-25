@@ -56,7 +56,7 @@ Cliquez sur "Créer et envoyer (push" : cela va avoir pour conséquence de faire
 
 Si une petite fenêtre s'ouvre "GitHub Sign in" : cliquez sur "Sign with your browser". Vous devriez obtenir le message "Authentication suceeded".<br><br>
 
-Dans le navigateur, retournez sur l'onglet du dépôt; Normalement vous devriez voir à gauche le dépôt 'Calculs' : cliquez dessus (ou si vous l'aviez fermé, retournez sur votre compte Github et cliquez sur votre dépôt).<br>
+Dans le navigateur, retournez sur l'onglet du dépôt sur GitHub. Normalement vous devriez voir à gauche le dépôt 'Calculs' : cliquez dessus (ou si vous l'aviez fermé, retournez sur votre compte Github et cliquez sur votre dépôt : vous pouvez voir la liste des dépôts en cliquant sur l'icone de GitHub sous forme de chat).<br>
 Le projet a bien été transféré. Remarquez les informations mentionnées au-dessus des fichiers :<br>
 — 2 commits : 2 transferts ont été réalisés.<br>
 — 1 branch : pour le moment il n'y a que la branche "master" qui est la branche principale. Vous verrez que pour proposer des correctifs, on travaillera sur une autre branche dans laquelle le projet sera copié, et ce n'est que si les correctifs conviennent, qu'ils seront intégrés (merge) à la branche "master".<br><br>
