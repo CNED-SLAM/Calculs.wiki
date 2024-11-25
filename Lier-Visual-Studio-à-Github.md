@@ -33,7 +33,8 @@ Dézippez le fichier téléchargé et renommez le dossier (qui doit avoir un nom
 
 Il est conseillé de déplacer ce dossier dans un dossier que vous aurez préalablement créé pour contenir vos projets Visual Studio. Si vous avez déjà un projet de ce nom, vous pouvez l'utiliser.<br><br>
 
-Entrez dans le dossier 'Calculs' et double cliquez sur le fichier 'Calculs.sln' (ou clic droit > ouvrir avec > Visual Studio Entreprise 2022).
+Entrez dans le dossier 'Calculs' et double cliquez sur le fichier 'Calculs.sln' (ou clic droit > ouvrir avec > Visual Studio Entreprise 2022).<br>
+Si une fenêtre d'alerte s'ouvre, cliquez sur "Approuver".
 
 
 <h1>3. Transférer le projet Visual Studio vers Github</h1>
