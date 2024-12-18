@@ -3,7 +3,7 @@ Cela consiste à analyser le code d'un dépôt public et éventuellement de prop
 Cette fonctionnalité est très puissante et permet à toute personne de faire des propositions sur n'importe quel dépôt public.<br>
 <br>
 Dans ce guide, vous allez jouer les 2 rôles : le propriétaire et l'intervenant qui propose une correction. Le but est que vous puissiez voir les 2 aspects.<br>
-Évidemment, dans la réalité, les 2 sont logiquement des personnes différentes.<br>
+En faitk cette configuration est tout à fait possible : on peut très bien faire des propositions sur un dépôt dont on est propriétaire.<br>
 <br>
 <strong>Important :<br>
 Pour suivre ce guide, vous devez préalablement avoir suivi le guide  "Lier Visual Studio à Github", présent dans ce même wiki et directement accessible avec ce lien :<br></strong>
